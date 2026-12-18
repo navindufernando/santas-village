@@ -1,0 +1,18 @@
+# Go build files
+*.exe
+*.test
+*.out
+/bin/
+dist/
+
+# IDE and editor files
+.idea/
+.vscode/
+.DS_Store
+
+# Temporary files
+*.tmp
+*.log
+
+# Generated archives
+*.zip
